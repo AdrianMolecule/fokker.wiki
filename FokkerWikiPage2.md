@@ -3,3 +3,9 @@
 [[https://github.com/AdrianMolecule/fokker/blob/main/fk-guna.pdf]]
 
 [[https://github.com/AdrianMolecule/fokker/blob/main/projectbox.pdf]]
+
+[[https://github.com/AdrianMolecule/fokker/blob/main/aileron.pdf]]
+
+see some other files in the directory
+[[https://github.com/AdrianMolecule/fokker/blob/main/]]
+
