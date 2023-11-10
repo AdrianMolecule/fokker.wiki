@@ -1,1 +1,1 @@
-[[https://github.com/AdrianMolecule/fokker/blob/main/fk-fuselaged.pdf|alt=octocat]]
+fuselage[[https://github.com/AdrianMolecule/fokker/blob/main/fk-fuselaged.pdf|alt=octocat]]
